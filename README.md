@@ -1,4 +1,4 @@
-h6 align="center">English</h6>
+<h6 align="center">English</h6>
 
 # Overview
 This project forecasts CO₂ based on recent CO₂ readings and compares two strategies: **Direct** and **Recursive**. It is also the 3rd project in the basic Machine Learning course taught by YouTuber Việt Nguyễn AI.
@@ -59,7 +59,7 @@ This project demonstrates practical time-series forecasting with missing-data ha
 <br><br>
 
 &nbsp;
-h6 align="center">Tiếng Việt</h6>
+<h6 align="center">Tiếng Việt</h6>
 
 # Tổng quan
 Đây là project dự đoán CO₂ dựa vào các kết quả CO₂ gần nhất và so sánh hai chiến lược **Direct** và **Recursive**. Ngoài ra, đây cũng là project thứ 3 trong khóa học Machine Learning cơ bản được dạy bởi YouTuber Việt Nguyễn AI.
